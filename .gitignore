@@ -1,0 +1,5 @@
+target/
+*.class
+*.log
+src/main/resources/db.properties
+lib/*.jar
